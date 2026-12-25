@@ -2,6 +2,8 @@
 
 **[Quick cheat sheet](docs/CHEATSHEET.md): every control and what it does.**
 
+**[Snapper button map basic](docs/button-map-basic.png): where each button takes you, on one page.**
+
 # Snapper
 
 <p align="center"><img src="docs/snapper-logo.png" alt="Snapper" width="256"></p>
